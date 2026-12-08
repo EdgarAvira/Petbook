@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.3.0
+## 1.0.0 — Initial release (Dec 8, 2026)
 - First GitHub release.
 - Left page: active pet with 3D model, bars and stat sheet; Trained block; Build Planner block with Open Planner and a Beast Training toggle button; Pet Families and stable slots.
 - Right page: All, Abilities, Passives and Family-Specific tabs, ability summary, Sources table with coordinates; right-click marks a rank known or unknown.

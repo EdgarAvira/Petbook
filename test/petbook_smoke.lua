@@ -1326,7 +1326,7 @@ do
   UI.main:Show(); trainerType = 3; services = {}
 end
 
--- ---------- Pet Families (0.3.0) ----------
+-- ---------- Pet Families ----------
 do
   local FU = ns.FamUI
   check(#ns.Families == 18, "18 tameable families in Families.lua")

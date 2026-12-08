@@ -2,7 +2,7 @@
 ## Title: Petbook
 ## Notes: A spellbook-style view of every hunter pet ability and rank in WoW Forever: what you know, what you are missing, and where to tame it.
 ## Author: EdgarAvira
-## Version: 0.3.0
+## Version: 1.0.0
 ## IconTexture: 1506460
 ## AddonCompartmentFunc: Petbook_OnAddonCompartmentClick
 ## SavedVariables: PetbookDB
