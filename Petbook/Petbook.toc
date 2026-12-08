@@ -1,0 +1,22 @@
+## Interface: 16001
+## Title: Petbook
+## Notes: A spellbook-style view of every hunter pet ability and rank in WoW Forever: what you know, what you are missing, and where to tame it.
+## Author: EdgarAvira
+## Version: 0.3.0
+## IconTexture: 1506460
+## AddonCompartmentFunc: Petbook_OnAddonCompartmentClick
+## SavedVariables: PetbookDB
+## SavedVariablesPerCharacter: PetbookCharDB
+
+Data.lua
+Families.lua
+Core.lua
+Stats.lua
+Widgets.lua
+Stable.lua
+LeftPage.lua
+FamiliesUI.lua
+Plan.lua
+UI.lua
+Minimap.lua
+Calc.lua
